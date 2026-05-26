@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Data and checkpoints (too large for git)
+checkpoints/
+data/raw/
+data/tokenizer/
+*.bin
+*.pt
+*.pth
+
+# Environment
+venv/
+.env
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
