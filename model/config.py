@@ -13,11 +13,12 @@ class ModelConfig:
     dropout: float = 0.1        # dropout rate
 
     # Training parameters
-    batch_size: int = 32        # per-GPU batch size
+    batch_size: int = 24        # per-GPU batch size
     learning_rate: float = 3e-4 # learning rate for AdamW optimizer
     warmup_steps: int = 1000    # number of steps to linearly warm up the learning rate
     max_steps: int = 100_000    # total number of training steps
     grad_clip: float = 1.0      # maximum gradient norm 
+    accum_steps: int = 2        # micro-batches per optimizer step (saves VRAM)
 
     # Hardware parameters
     device: str = "cuda" if torch.cuda.is_available() else "cpu"  # device to train on
